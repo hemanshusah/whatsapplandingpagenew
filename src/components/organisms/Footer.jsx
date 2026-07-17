@@ -14,7 +14,6 @@ const footerLinks = [
     links: [
       { label: "FAQ", href: "/faq.html" },
       { label: "Documentation", href: "/documentation.html" },
-      { label: "Tutorial", href: "/tutorial.html" },
       { label: "Support", href: "/support.html" },
     ]
   },

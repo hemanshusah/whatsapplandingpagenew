@@ -221,81 +221,81 @@ export default function Header() {
                       {/* Right column showcase article cards */}
                       <div className="col-span-12 lg:col-span-6 grid grid-cols-12 gap-x-6">
                         <div className="col-span-12 xl:col-span-6">
-                          <a href="/whatsapp.html" className="block">
-                            <article className="p-3 border border-stroke-1 dark:border-background-7 rounded-2xl space-y-3 group">
-                              <figure className="rounded-lg overflow-hidden">
-                                <img
-                                  src="/images/ns-img-6.png"
-                                  alt="Whatsapp Tool"
-                                  className="w-full h-40 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500 ease-in-out"
-                                />
-                              </figure>
-                              <div className="space-y-14">
+                          <a href="/whatsapp.html" className="block h-full">
+                            <article className="p-3 border border-stroke-1 dark:border-background-7 rounded-2xl space-y-3 group h-full flex flex-col justify-between">
+                              <div>
+                                <figure className="rounded-lg overflow-hidden mb-3">
+                                  <img
+                                    src="/images/ns-img-6.png"
+                                    alt="Whatsapp Tool"
+                                    className="w-full h-40 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500 ease-in-out"
+                                  />
+                                </figure>
                                 <div>
                                   <p className="text-heading-6 font-normal text-secondary dark:text-accent">Whatsapp Tool</p>
                                   <p className="text-tagline-1 font-normal text-secondary/60 dark:text-accent/60">
                                     The ultimate WhatsApp marketing <br /> tool for businesses.
                                   </p>
                                 </div>
-                                <div>
-                                  <a
-                                    href="/whatsapp.html"
-                                    className="bg-secondary group group-hover:bg-primary-500 transition-all duration-500 ease-in-out ring-[6px] ring-background-12 dark:ring-background-7 rounded-full w-16 relative overflow-hidden flex items-center justify-center space-y-5 h-9.5 px-5 py-2"
-                                  >
-                                    <figure className="size-6 relative items-center justify-center overflow-hidden">
-                                      <img
-                                        src="/images/icons/new-arrow-white.svg"
-                                        alt="new-arrow"
-                                        className="size-full absolute inset-0 -translate-x-6 object-cover group-hover:translate-x-1 transition-transform duration-400 ease-in-out"
-                                      />
-                                      <img
-                                        src="/images/icons/new-arrow-white.svg"
-                                        alt="new-arrow"
-                                        className="size-full object-cover group-hover:translate-x-6 transition-transform duration-400 ease-in-out"
-                                      />
-                                    </figure>
-                                  </a>
-                                </div>
+                              </div>
+                              <div className="mt-4">
+                                <a
+                                  href="/whatsapp.html"
+                                  className="bg-secondary group group-hover:bg-primary-500 transition-all duration-500 ease-in-out ring-[6px] ring-background-12 dark:ring-background-7 rounded-full w-16 relative overflow-hidden flex items-center justify-center space-y-5 h-9.5 px-5 py-2"
+                                >
+                                  <figure className="size-6 relative items-center justify-center overflow-hidden">
+                                    <img
+                                      src="/images/icons/new-arrow-white.svg"
+                                      alt="new-arrow"
+                                      className="size-full absolute inset-0 -translate-x-6 object-cover group-hover:translate-x-1 transition-transform duration-400 ease-in-out"
+                                    />
+                                    <img
+                                      src="/images/icons/new-arrow-white.svg"
+                                      alt="new-arrow"
+                                      className="size-full object-cover group-hover:translate-x-6 transition-transform duration-400 ease-in-out"
+                                    />
+                                  </figure>
+                                </a>
                               </div>
                             </article>
                           </a>
                         </div>
                         <div className="col-span-12 xl:col-span-6">
-                          <a href="/blog-details.html" className="block">
-                            <article className="p-3 border border-stroke-1 dark:border-background-7 rounded-2xl space-y-3 group">
-                              <figure className="rounded-lg overflow-hidden">
-                                <img
-                                  src="/images/ns-img-425.jpg"
-                                  alt="Featured"
-                                  className="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-500 ease-in-out"
-                                />
-                              </figure>
-                              <div className="space-y-14">
+                          <a href="/blog-details.html" className="block h-full">
+                            <article className="p-3 border border-stroke-1 dark:border-background-7 rounded-2xl space-y-3 group h-full flex flex-col justify-between">
+                              <div>
+                                <figure className="rounded-lg overflow-hidden mb-3">
+                                  <img
+                                    src="/images/ns-img-425.jpg"
+                                    alt="Featured"
+                                    className="w-full h-40 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500 ease-in-out"
+                                  />
+                                </figure>
                                 <div>
                                   <p className="text-heading-6 font-normal text-secondary dark:text-accent">Combine Unified</p>
                                   <p className="text-tagline-1 font-normal text-secondary/60 dark:text-accent/60">
                                     One API. Countless product <br /> integrations.
                                   </p>
                                 </div>
-                                <div>
-                                  <a
-                                    href="/blog-details.html"
-                                    className="bg-secondary group group-hover:bg-primary-500 transition-all duration-500 ease-in-out ring-[6px] ring-background-12 dark:ring-background-7 rounded-full w-16 relative overflow-hidden flex items-center justify-center space-y-5 h-9.5 px-5 py-2"
-                                  >
-                                    <figure className="size-6 relative items-center justify-center overflow-hidden">
-                                      <img
-                                        src="/images/icons/new-arrow-white.svg"
-                                        alt="new-arrow"
-                                        className="size-full absolute inset-0 -translate-x-6 object-cover group-hover:translate-x-1 transition-transform duration-400 ease-in-out"
-                                      />
-                                      <img
-                                        src="/images/icons/new-arrow-white.svg"
-                                        alt="new-arrow"
-                                        className="size-full object-cover group-hover:translate-x-6 transition-transform duration-400 ease-in-out"
-                                      />
-                                    </figure>
-                                  </a>
-                                </div>
+                              </div>
+                              <div className="mt-4">
+                                <a
+                                  href="/blog-details.html"
+                                  className="bg-secondary group group-hover:bg-primary-500 transition-all duration-500 ease-in-out ring-[6px] ring-background-12 dark:ring-background-7 rounded-full w-16 relative overflow-hidden flex items-center justify-center space-y-5 h-9.5 px-5 py-2"
+                                >
+                                  <figure className="size-6 relative items-center justify-center overflow-hidden">
+                                    <img
+                                      src="/images/icons/new-arrow-white.svg"
+                                      alt="new-arrow"
+                                      className="size-full absolute inset-0 -translate-x-6 object-cover group-hover:translate-x-1 transition-transform duration-400 ease-in-out"
+                                    />
+                                    <img
+                                      src="/images/icons/new-arrow-white.svg"
+                                      alt="new-arrow"
+                                      className="size-full object-cover group-hover:translate-x-6 transition-transform duration-400 ease-in-out"
+                                    />
+                                  </figure>
+                                </a>
                               </div>
                             </article>
                           </a>
