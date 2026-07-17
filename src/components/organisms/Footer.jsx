@@ -151,13 +151,7 @@ export default function Footer() {
         {/* Divider & Copyright */}
         <div className="relative overflow-hidden pt-6 pb-[60px] text-center">
           <div className="footer-divider bg-stroke-2 dark:bg-accent/5 absolute top-0 right-0 left-0 mx-auto h-px w-0 origin-center"></div>
-          <p
-            data-ns-animate
-            data-delay="0.7"
-            data-offset="10"
-            data-start="top 105%"
-            className="text-secondary dark:text-accent/60 font-normal"
-          >
+          <p className="text-secondary dark:text-accent/60 font-normal">
             Copyright &copy; Nexsas – smart application for modern business
           </p>
         </div>
