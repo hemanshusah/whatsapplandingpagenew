@@ -1,0 +1,294 @@
+import React from 'react';
+import MainLayout from '../components/layout/MainLayout';
+
+function LoginPage() {
+  return (
+    <MainLayout>
+      <section className="lg:pt-[180px] pt-[120px] lg:pb-[100px] pb-[70px]">
+  <div className="main-container">
+    <div
+      data-ns-animate
+      data-delay="0.1"
+      className="max-w-[866px] w-full mx-auto overflow-hidden sm:bg-[url('/images/ns-img-375.jpg')] bg-cover bg-center bg-no-repeat rounded-4xl sm:p-[70px]"
+    >
+      <div
+        data-ns-animate
+        data-delay="0.1"
+        className="max-w-[400px] bg-background-1 dark:bg-background-6 rounded-[20px] py-14 px-8"
+      >
+        <form className="mb-6">
+          <fieldset className="space-y-2 mb-4">
+            <label
+              for="email"
+              className="block text-tagline-2 font-medium text-secondary dark:text-accent select-none"
+            >
+              Your email
+            </label>
+            <input type="email" id="email" className="auth-form-input" placeholder="Email address" />
+          </fieldset>
+          <fieldset className="space-y-2 mb-3">
+            <label
+              for="password"
+              className="block text-tagline-2 font-medium text-secondary dark:text-accent select-none"
+            >
+              Password
+            </label>
+            <input
+              type="password"
+              id="password"
+              className="auth-form-input"
+              placeholder="At least 8 characters"
+            />
+          </fieldset>
+          <div className="flex items-center justify-between">
+            <div>
+              <label className="inline-flex items-center gap-2 cursor-pointer">
+                <input
+                  type="checkbox"
+                  name="terms"
+                  required
+                  className="peer sr-only"
+                  aria-label="Remember me"
+                />
+                <span
+                  className="size-5 rounded-full border border-stroke-3 dark:border-stroke-7 relative after:absolute after:size-3 after:bg-primary-500 after:rounded-full after:top-1/2 after:left-1/2 after:-translate-x-1/2 after:-translate-y-1/2 after:opacity-0 peer-checked:after:opacity-100 peer-checked:border-primary-500 cursor-pointer"
+                ></span>
+                <span
+                  className="text-tagline-2 text-secondary dark:text-accent font-medium select-none"
+                >
+                  Remember me
+                </span>
+              </label>
+            </div>
+            <div>
+              <a
+                href="#"
+                className="text-tagline-2 text-secondary dark:text-accent font-medium underline"
+                >Forgot password?</a
+              >
+            </div>
+          </div>
+          <div className="mt-8">
+            <button
+              type="submit"
+              className="btn btn-md btn-primary w-full before:content-none first-letter:uppercase"
+            >
+              Log In
+            </button>
+          </div>
+        </form>
+        <div>
+          <p
+            className="text-center text-tagline-2 text-secondary flex items-center justify-center gap-1 dark:text-accent font-normal"
+          >
+            Not registered yet?
+            <a href="#" className="text-tagline-1 font-medium footer-link-v2">Create an Account</a>
+          </p>
+          <div className="py-8 text-center">
+            <p className="text-tagline-2 font-normal text-secondary dark:text-accent">Or</p>
+          </div>
+          <div className="space-y-4">
+            <button
+              className="flex items-center justify-center gap-2 w-full border border-stroke-3 dark:border-stroke-7 py-3 px-8 rounded-full cursor-pointer group transition-colors duration-500 ease-in-out hover:bg-primary-500"
+            >
+              <span className="size-6 block">
+                <img src="./images/icons/google.svg" alt="google" className="size-full" />
+              </span>
+              <span
+                className="text-tagline-2 font-medium text-secondary dark:text-accent group-hover:text-accent transition-colors duration-500 ease-in-out"
+              >
+                Continue with Google
+              </span>
+            </button>
+            <button
+              className="flex items-center justify-center gap-2 w-full border border-stroke-3 dark:border-stroke-7 py-3 px-8 rounded-full cursor-pointer group transition-colors duration-500 ease-in-out hover:bg-primary-500"
+            >
+              <span className="size-6 block">
+                <img src="./images/icons/facebook-v2.svg" alt="facebook" className="size-full" />
+              </span>
+              <span
+                className="text-tagline-2 font-medium text-secondary dark:text-accent group-hover:text-accent transition-colors duration-500 ease-in-out"
+              >
+                Continue with facebook
+              </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      
+<section
+  className="py-[50px] md:py-20 lg:py-28 dark:bg-background-5 bg-white"
+  aria-label="Use Case Overview"
+>
+  <div className="main-container">
+    <div className="flex items-center flex-col lg:flex-row justify-between">
+      <div
+        className="xl:max-w-[650px] lg:max-w-[476px] max-[400px]:max-w-[300px] w-full space-y-5 text-center lg:text-left"
+      >
+        <span
+          data-ns-animate
+          data-delay="0.3"
+          className="badge badge-green badge-yellow-v2"
+          >Get started</span
+        >
+        <div className="space-y-3">
+          <h2
+            data-ns-animate
+            data-delay="0.4"
+            className="text-secondary dark:text-accent text-heading-5 sm:text-heading-4 lg:text-heading-2"
+          >
+            Build a complete website using the assistance
+            <span className="text-primary-500 hidden"></span>
+          </h2>
+          <p data-ns-animate data-delay="0.5">Start your free trial today and see your ideas come to life easily and creatively.</p>
+        </div>
+      </div>
+
+      <div
+        className="lg:basis-[486px] space-y-6 md:ml-0 xl:ml-[80px] pt-[40px] lg:pt-[67px] w-full sm:w-[80%] md:w-[60%]"
+      >
+        <form
+          data-ns-animate
+          data-delay="0.6"
+          action="#"
+          method="post"
+          className="flex items-center flex-col gap-5 sm:flex-row justify-start lg:gap-3"
+        >
+          <input
+            type="email"
+            name="email"
+            id="userEmail-cta-v1"
+            placeholder="Enter your email"
+            required
+            className="px-[18px] shadow-1 h-12 py-3 placeholder:text-secondary/50 rounded-full border border-stroke-1 lg:max-w-[340px] md:w-[71%] w-full max-[376px]:w-full dark:border-stroke-7 dark:placeholder:text-accent/60 focus:outline-none focus:border-primary-600 dark:focus:border-primary-400 dark:text-accent placeholder:font-normal font-normal"
+          />
+
+          <div className="group w-full md:w-auto inline-block">
+            <button
+              type="submit"
+              className="inline-flex items-center justify-center rounded-full cursor-pointer gap-1.5 group-hover:bg-secondary text-center transition-all duration-500 ease-in-out md:h-12 font-normal text-nowrap group-hover:scale-101 lowercase shadow-1 bg-primary-500 border-stroke-7 text-white text-tagline-1 px-5 py-2.5 w-full md:w-auto mx-auto md:mx-0 hover:btn-secondary dark:hover:btn-accent"
+            >
+              <span
+                className="inline-block transition-transform duration-300 ease-in-out first-letter:uppercase"
+                >Get started
+              </span>
+
+              <div className="relative overflow-hidden size-6">
+                
+                <span
+                  className="group-hover:translate-x-1 -translate-x-6 absolute inset-0 transition-transform duration-300 ease-in-out"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <path d="M11 5H13V7H11V5Z" fill="white" />
+                    <path d="M5 5H7V7H5V5Z" fill="white" />
+                    <path d="M14 8H16V10H14V8Z" fill="white" />
+                    <path d="M8 8H10V10H8V8Z" fill="white" />
+                    <path d="M17 11H19V13H17V11Z" fill="white" />
+                    <path d="M11 11H13V13H11V11Z" fill="white" />
+                    <path d="M14 14H16V16H14V14Z" fill="white" />
+                    <path d="M8 14H10V16H8V14Z" fill="white" />
+                    <path d="M11 17H13V19H11V17Z" fill="white" />
+                    <path d="M5 17H7V19H5V17Z" fill="white" />
+                  </svg>
+                </span>
+
+                
+                <span
+                  className="group-hover:translate-x-6 absolute -translate-x-2 transition-transform duration-300 ease-in-out"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <path d="M11 5H13V7H11V5Z" fill="white" />
+                    <path d="M5 5H7V7H5V5Z" fill="white" />
+                    <path d="M14 8H16V10H14V8Z" fill="white" />
+                    <path d="M8 8H10V10H8V8Z" fill="white" />
+                    <path d="M17 11H19V13H17V11Z" fill="white" />
+                    <path d="M11 11H13V13H11V11Z" fill="white" />
+                    <path d="M14 14H16V16H14V14Z" fill="white" />
+                    <path d="M8 14H10V16H8V14Z" fill="white" />
+                    <path d="M11 17H13V19H11V17Z" fill="white" />
+                    <path d="M5 17H7V19H5V17Z" fill="white" />
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </div>
+        </form>
+        <ul
+          className="flex flex-row items-center justify-center gap-x-4 sm:gap-x-6 sm:gap-y-0 gap-y-5 lg:justify-start"
+        >
+          <li
+            data-ns-animate
+            data-delay="0.7"
+            className="flex items-center justify-center gap-2"
+          >
+            <span
+              className="size-[18px] bg-secondary dark:bg-accent rounded-full flex items-center justify-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="10"
+                height="7"
+                viewBox="0 0 10 7"
+                fill="none"
+                aria-hidden="true"
+                className="fill-white dark:fill-secondary"
+              >
+                <path
+                  d="M4.31661 6.75605L9.74905 1.42144C10.0836 1.0959 10.0836 0.569702 9.74905 0.244158C9.41446 -0.081386 8.87363 -0.081386 8.53904 0.244158L3.7116 4.99012L1.46096 2.78807C1.12636 2.46253 0.585538 2.46253 0.250945 2.78807C-0.0836483 3.11362 -0.0836483 3.63982 0.250945 3.96536L3.1066 6.75605C3.27347 6.91841 3.49253 7 3.7116 7C3.93067 7 4.14974 6.91841 4.31661 6.75605Z"
+                />
+              </svg>
+            </span>
+            <p className="text-tagline-3 sm:text-tagline-2">
+              No credit card required
+            </p>
+          </li>
+          <li
+            data-ns-animate
+            data-delay="0.8"
+            className="flex items-center justify-center gap-2"
+          >
+            <span
+              className="size-[18px] bg-secondary dark:bg-accent rounded-full flex items-center justify-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="10"
+                height="7"
+                viewBox="0 0 10 7"
+                fill="none"
+                aria-hidden="true"
+                className="fill-white dark:fill-secondary"
+              >
+                <path
+                  d="M4.31661 6.75605L9.74905 1.42144C10.0836 1.0959 10.0836 0.569702 9.74905 0.244158C9.41446 -0.081386 8.87363 -0.081386 8.53904 0.244158L3.7116 4.99012L1.46096 2.78807C1.12636 2.46253 0.585538 2.46253 0.250945 2.78807C-0.0836483 3.11362 -0.0836483 3.63982 0.250945 3.96536L3.1066 6.75605C3.27347 6.91841 3.49253 7 3.7116 7C3.93067 7 4.14974 6.91841 4.31661 6.75605Z"
+                />
+              </svg>
+            </span>
+            <p className="text-tagline-3 sm:text-tagline-2">14-Day free trial</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+    </MainLayout>
+  );
+}
+
+export default LoginPage;
