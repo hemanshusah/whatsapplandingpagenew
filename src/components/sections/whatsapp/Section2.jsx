@@ -89,7 +89,7 @@ export default function Section2() {
         <div className="flex-1 sm:mx-auto sm:max-w-[500px] lg:max-w-full">
           <div className="flex items-center justify-center">
             <figure className="lg:inline-block">
-              <img src="./images/ns-img-6.png" alt="WhatsApp broadcast feature illustration" className="w-fit object-cover" />
+              <img src="./images/ns-img-6.png" alt="WhatsApp broadcast feature illustration" width={548} height={336} className="w-fit object-cover" />
             </figure>
           </div>
         </div>
