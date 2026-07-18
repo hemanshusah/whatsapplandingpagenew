@@ -14,6 +14,7 @@ const companyLinks = [
 
 const platformOverviewLinks = [
   { href: "/whatsapp.html", title: "Whatsapp Tool" },
+  { href: "/lead-management.html", title: "Lead Management" },
   { href: "/features.html", title: "Features & Capabilities" },
   { href: "/process.html", title: "Process & Workflow" },
 ];
@@ -272,7 +273,7 @@ export default function Header() {
                                   />
                                 </figure>
                                 <div>
-                                  <p className="text-heading-6 font-normal text-secondary dark:text-accent">Combine Unified</p>
+                                  <p className="text-heading-6 font-normal text-secondary dark:text-accent">Lead Management</p>
                                   <p className="text-tagline-1 font-normal text-secondary/60 dark:text-accent/60">
                                     One API. Countless product <br /> integrations.
                                   </p>
