@@ -50,6 +50,7 @@ import WhitepaperDetailsPage from './pages/WhitepaperDetailsPage';
 import WhitepaperPage from './pages/WhitepaperPage';
 import WhyChooseUsPage from './pages/WhyChooseUsPage';
 import WhatsappPage from './pages/WhatsappPage';
+import LeadManagementPage from './pages/LeadManagementPage';
 
 
 function RouteChangeObserver() {
@@ -184,6 +185,7 @@ function App() {
         <Route path="/use-case.html" element={<UseCasePage />} />
         <Route path="/whitepaper-details.html" element={<WhitepaperDetailsPage />} />
         <Route path="/whatsapp.html" element={<WhatsappPage />} />
+        <Route path="/lead-management.html" element={<LeadManagementPage />} />
         <Route path="/whitepaper.html" element={<WhitepaperPage />} />
         <Route path="/why-choose-us.html" element={<WhyChooseUsPage />} />
         <Route path="*" element={<NotFoundPage />} />
